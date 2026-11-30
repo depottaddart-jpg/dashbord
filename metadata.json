@@ -1,0 +1,6 @@
+{
+  "name": "Drive & Blogger Product Publisher",
+  "description": "Upload product images to Google Drive, validate public sharing, and publish articles to Blogger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
